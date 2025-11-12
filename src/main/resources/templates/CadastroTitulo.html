@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Título</title>
+    <link rel="stylesheet" type="text/css" href="/css/bootstrap.min.css"/>
+</head>
+
+<body>
+    <nav class="navbar navbar-dark bg-primary">
+        <a class="navbar-brand">
+            <img src="/images/logo-ifmt.png" width="150" height="150" alt="IFMT"/>
+        </a>
+    </nav>
+
+    <div class="card">
+        <div class="card-header tux-titulo-panel">
+            <span>Cadastro Novo Título</span>
+        </div>
+
+        <div class="card-body">
+            <form action="/titulos" method="POST">
+
+                <div class="form-group row">
+                    <label for="descricao" class="col-sm-2 col-form-label">Descrição</label>
+                    <div class="col-sm-4">
+                        <input type="text" class="form-control" id="descricao" name="descricao" placeholder="Descrição" />
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label for="dataVencimento" class="col-sm-2 col-form-label">Data de Vencimento</label>
+                    <div class="col-sm-2">
+                        <input type="date" class="form-control" id="dataVencimento" name="dataVencimento"/>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label for="valor" class="col-sm-2 col-form-label">Valor</label>
+                    <div class="col-sm-2">
+                        <input type="text" class="form-control" id="valor" name="valor" placeholder="0,00" />
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <label for="status" class="col-sm-2 col-form-label">Status</label>
+                    <div class="col-sm-2">
+                        <select class="form-control" id="status" name="status">
+                            <option value="PENDENTE">Pendente</option>
+                            <option value="RECEBIDO">Recebido</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group row">
+                    <div class="col-md-2 offset-md-2 col-sm-10">
+                        <button type="submit" class="btn btn-primary">Salvar</button>
+                    </div>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/jquery-3.4.1.min.js"></script>
+    <script src="/js/popper.min.js"></script>
+    <script src="/js/bootstrap.min.js"></script>
+</body>
+</html>
