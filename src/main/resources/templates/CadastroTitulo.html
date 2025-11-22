@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
     <title>Cadastro de Título</title>
@@ -19,6 +19,21 @@
         </div>
 
         <div class="card-body">
+
+        
+            
+            <div class="alert alert-success alert-dismissible fade show"
+                 role="alert"
+                 th:if="${!#strings.isEmpty(mensagem)}">
+
+                <span th:text="${mensagem}">Salvo com Sucesso!</span>
+
+                <button type="button" class="close" data-dismiss="alert" aria-label="Fechar">
+                    <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+
+            <!-- FORMULÁRIO PRINCIPAL -->
             <form action="/titulos" method="POST">
 
                 <div class="form-group row">
@@ -38,7 +53,7 @@
                 <div class="form-group row">
                     <label for="valor" class="col-sm-2 col-form-label">Valor</label>
                     <div class="col-sm-2">
-                        <input type="text" class="form-control" id="valor" name="valor" placeholder="0,00" />
+                        <input type="text" class="form-control" id="valor" name="valor" placeholder="0.00" />
                     </div>
                 </div>
 
@@ -59,6 +74,7 @@
                 </div>
 
             </form>
+
         </div>
     </div>
 
